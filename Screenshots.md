@@ -1,0 +1,1 @@
+Two sample screenshots from the control panel used on Prettig personeel (www.prettigpersoneel.nl)
